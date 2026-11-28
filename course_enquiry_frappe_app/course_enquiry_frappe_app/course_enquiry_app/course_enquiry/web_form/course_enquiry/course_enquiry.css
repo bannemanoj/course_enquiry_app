@@ -1,0 +1,48 @@
+:root { --enquiry-brand: #f02d00; }
+
+.web-form-container {
+    max-width: 760px;
+    margin: 36px auto;
+    padding: 28px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .07);
+}
+
+.web-form-container h1,
+.web-form-container .page-title {
+    color: var(--enquiry-brand);
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.web-form-container .form-group { margin-bottom: 18px; }
+.web-form-container .form-control {
+    min-height: 44px;
+    border-radius: 8px;
+}
+
+.web-form-container .btn-primary,
+.web-form-container button[type="submit"] {
+    background: var(--enquiry-brand) !important;
+    border-color: var(--enquiry-brand) !important;
+    color: #fff !important;
+    border-radius: 8px;
+    padding: 11px 26px;
+    font-weight: 600;
+}
+
+.web-form-container .btn-primary:hover,
+.web-form-container button[type="submit"]:hover { filter: brightness(.92); }
+
+@media (max-width: 600px) {
+    .web-form-container {
+        margin: 14px 10px;
+        padding: 18px 14px;
+        border-radius: 10px;
+    }
+    .web-form-container h1,
+    .web-form-container .page-title { font-size: 24px; }
+    .web-form-container button[type="submit"],
+    .web-form-container .btn-primary { width: 100%; }
+}

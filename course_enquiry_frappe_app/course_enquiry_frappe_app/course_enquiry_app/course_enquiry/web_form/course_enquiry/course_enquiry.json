@@ -1,0 +1,25 @@
+{
+  "doctype": "Web Form",
+  "name": "course-enquiry",
+  "title": "Course Enquiry",
+  "route": "course-enquiry",
+  "doc_type": "Course Enquiry",
+  "module": "Course Enquiry",
+  "published": 1,
+  "login_required": 0,
+  "allow_edit": 0,
+  "allow_multiple": 1,
+  "allow_print": 0,
+  "allow_comments": 0,
+  "show_list": 0,
+  "success_message": "Thank you! Your course enquiry has been submitted successfully. Our team will contact you soon.",
+  "success_title": "Enquiry Submitted",
+  "fields": [
+    {"fieldname": "full_name", "label": "Full Name", "fieldtype": "Data", "reqd": 1},
+    {"fieldname": "email", "label": "Email Address", "fieldtype": "Data", "reqd": 1},
+    {"fieldname": "phone", "label": "Phone Number", "fieldtype": "Data", "reqd": 1},
+    {"fieldname": "course", "label": "Course", "fieldtype": "Data", "reqd": 1},
+    {"fieldname": "qualification", "label": "Qualification", "fieldtype": "Select", "reqd": 1},
+    {"fieldname": "message", "label": "Message", "fieldtype": "Small Text"}
+  ]
+}
